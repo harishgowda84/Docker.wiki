@@ -13,3 +13,35 @@ sudo docker version
 To get configuration information about docker
 sudo docker info
 
+Image is an application we want to run
+Container is an instance of image running as a process
+
+Starting a container: nginx
+
+harishgowda@harishgowda-VirtualBox:~$ sudo docker container run --publish 80:80 --name nginx --detach nginx
+Unable to find image 'nginx:latest' locally
+latest: Pulling from library/nginx
+6ec7b7d162b2: Pull complete 
+bbce32568f49: Pull complete 
+5928664fb2b3: Pull complete 
+a85e904c7548: Pull complete 
+ac39958ca6b1: Pull complete 
+Digest: sha256:31de7d2fd0e751685e57339d2b4a4aa175aea922e592d36a7078d72db0a45639
+Status: Downloaded newer image for nginx:latest
+2d2a1397e478305e4fcc6fa8c6400ccf8add7c18cb69669c44c273b1ca2dea08
+h
+
+Listing of all containers:
+
+harishgowda@harishgowda-VirtualBox:~$ sudo docker container ls -a
+CONTAINER ID   IMAGE     COMMAND                  CREATED              STATUS          PORTS                NAMES
+2d2a1397e478   nginx     "/docker-entrypoint.…"   About a minute ago   Up 58 seconds   0.0.0.0:80->80/tcp   nginx
+
+Stopping the container:
+
+sudo docker container stop 2d2
+
+
+
+
+
