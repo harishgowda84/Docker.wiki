@@ -10,7 +10,9 @@ Once installed successfully, check for docker version
 
 sudo docker version
 
+
 To get configuration information about docker
+
 sudo docker info
 
 Image is an application we want to run
@@ -19,6 +21,7 @@ Container is an instance of image running as a process
 Getting logs for the container
 
 sudo docker container logs h_nginx
+
 
 Getting process id for the container
 
@@ -29,9 +32,11 @@ sudo docker container top h_nginx
 
 
 
+
 Starting a container: nginx
 
 harishgowda@harishgowda-VirtualBox:~$ sudo docker container run --publish 80:80 --name nginx --detach nginx
+
 Unable to find image 'nginx:latest' locally
 latest: Pulling from library/nginx
 6ec7b7d162b2: Pull complete 
@@ -47,12 +52,14 @@ h
 Listing of all containers:
 
 harishgowda@harishgowda-VirtualBox:~$ sudo docker container ls -a
+
 CONTAINER ID   IMAGE     COMMAND                  CREATED              STATUS          PORTS                NAMES
 2d2a1397e478   nginx     "/docker-entrypoint.…"   About a minute ago   Up 58 seconds   0.0.0.0:80->80/tcp   nginx
 
 Stopping the container:
 
 sudo docker container stop 2d2
+
 
 
 
