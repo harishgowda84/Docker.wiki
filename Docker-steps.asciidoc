@@ -16,6 +16,19 @@ sudo docker info
 Image is an application we want to run
 Container is an instance of image running as a process
 
+Getting logs for the container
+
+sudo docker container logs h_nginx
+
+Getting process id for the container
+
+sudo docker container top h_nginx
+
+
+
+
+
+
 Starting a container: nginx
 
 harishgowda@harishgowda-VirtualBox:~$ sudo docker container run --publish 80:80 --name nginx --detach nginx
