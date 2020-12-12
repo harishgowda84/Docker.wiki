@@ -56,9 +56,33 @@ harishgowda@harishgowda-VirtualBox:~$ sudo docker container ls -a
 CONTAINER ID   IMAGE     COMMAND                  CREATED              STATUS          PORTS                NAMES
 2d2a1397e478   nginx     "/docker-entrypoint.…"   About a minute ago   Up 58 seconds   0.0.0.0:80->80/tcp   nginx
 
+For stopping or removing the container you can use both container id or name of the container
 Stopping the container:
 
-sudo docker container stop 2d2
+sudo docker container stop 2d2 (or name of the docker)
+
+Removing the container
+
+sudo docker rm  h_nginx
+
+Inspecting the container
+
+sudo docker engine inspect mysql
+
+Running MYSQL database from docker
+
+Copy the password from mysql logs
+
+yeic1ahd2soof7pahHu7aiy3Fioxu6Ee
+
+Execute commands in running container
+
+sudo docker container exec -it mysql sh
+
+mysql -u root -p
+
+Enter the password and you are good to go
+
 
 
 
