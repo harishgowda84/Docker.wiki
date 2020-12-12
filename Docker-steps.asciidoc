@@ -1,0 +1,15 @@
+Getting docker
+
+Go to http://get.docker.com/
+Run below commands
+
+  $ curl -fsSL https://get.docker.com -o get-docker.sh
+  $ sh get-docker.sh
+
+Once installed successfully, check for docker version
+
+sudo docker version
+
+To get configuration information about docker
+sudo docker info
+
